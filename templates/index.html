@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Secret Letter ❤️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="background-hearts" id="hearts"></div>
+
+<!--Welcome Screen -->
+<div id="welcomeScreen">
+    <div class="welcome-content">
+        <div class="rose">🌹</div>
+        <h1>A Little Surprise</h1>
+        <p>Just For You ❤️</p>
+        <button id="startButton">Open Your Surprise 💌</button>
+    </div>
+</div>
+<main class="container">
+
+    <h1>A Little Surprise For You 🌷</h1>
+
+    <p class="subtitle">
+        A special letter, made just for you...
+    </p>
+
+    <div class="envelope-area">
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter" id="letter">
+
+                <h2>Just For You ❤️</h2>
+
+                <img
+                    src="{{ url_for('static', filename='media/eyes.jpeg') }}"
+                    class="eyes-photo"
+                    alt="Special photo">
+
+                <p class="shayari">
+                    তোকে ভীষণ মিস করছি।
+                    জানি না কীভাবে বোঝাবো, কিন্তু দিনের প্রতিটা ছোট ছোট মুহূর্তে তোর কথা মনে পড়ে।
+                    শুধু একটাই ইচ্ছে, তুই একটু পাশে থাকো।
+                    দূরত্ব যতই থাকুক, মনটা সবসময় তোর কাছেই পড়ে থাকে। ❤️
+                    খুব ভালোবাসি তোকে।
+                    সবচেয়ে বেশি মিস করছি ওই চোখ দুটোকে।
+                    একটা শায়রি পেয়েছিলাম যা আমার feelins র সঙ্গে খুব match খায় তাই সোনাচ্ছি।
+                    
+                    Teri ankhe kitni khubsurat hay ye baya karneko agar mujhe labjs mil jaye
+                    to kya khak khubsurat hay teri ankhe.Magar firbhi may kosis karne se bas nahi ati,
+                    Ab teri ankho ko khwab kahu ya yu kahu ki tere ankho me khudko dakhne ki khwab hay.
+                    ya yu kahu ki tere ankho me jab khudko dakhletihu to 
+                    ittna khubsurat lagta hu ki khud se mohabbat hone lagi hay.
+                    Tere najro ke nur ke bare me ab may kya likhu, 
+                    agar mere  ankhe dakh na sakti to tere ankho ke nur se dakhne lagti.
+                    tere ankhe kitne khubsurat hay ye baya karneko agar mujhe labjs mil jaye
+                    to kya khak khubsurat hay teri ankhe.magar firbhi may kosis karne se bas nahi ati,
+                    Aur agar may labz dhundna chor du to kya kya khak khubsurat hay meri mohobbat.
+
+                   
+                </p>
+
+                </audio>
+
+                <p class="ending">
+                    A little surprise, with lots of love ❤️ made by your 😇 or 🫶
+                </p>
+
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="seal">❤</div>
+
+        </div>
+
+    </div>
+
+    <button id="openButton">
+        Open Your Letter 💌
+    </button>
+
+    <p class="footer">Made with care ✨</p>
+
+</main>
+
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="{{ url_for('static', filename='media/background.mpeg') }}" type="audio/mpeg">
+</audio>
+
+<button id="musicButton">🎵 Play Background Music</button>
+
+
+
+<div id="musicIndicator"
+class="music-indicator">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
